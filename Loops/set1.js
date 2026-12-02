@@ -115,22 +115,61 @@
 // console.log(count)
 
 
-for(let i = 1; i<=100; i++){
-    if(i%3===0){
-        console.log("Fizz")
+// for(let i = 1; i<=100; i++){
+//     if(i%3===0){
+//         console.log("Fizz")
 
-    }
+//     }
 
 
-    if(i%5===0){
-        console.log("Buzz")
-    }
+//     if(i%5===0){
+//         console.log("Buzz")
+//     }
 
-    if(i%3 ===0 && i%5===0){
-        console.log("FizzBuzz")
-    }
+//     if(i%3 ===0 && i%5===0){
+//         console.log("FizzBuzz")
+//     }
 
-    else{
-        console.log(i)
-    }
+//     else{
+//         console.log(i)
+//     }
+// } 
+
+
+
+
+// for(let i = 1; i <= 5; i++){
+//     console.log("Hello")
+// } 
+
+// for(let i = 2; i <= 20; i+= 2){
+//     console.log(i);
+// }
+
+
+
+// for (let i = 10; i >= 1; i--) {
+//     console.log(i);
+// }
+
+
+// for(let i = 1; i<= 10; i++){
+//     console.log(6 * i)
+
+// } 
+
+
+
+// let sum = 0;
+// for(let i = 1; i<= 100; i++){
+//     sum = sum + i;
+// }
+
+
+// console.log(sum); 
+
+let name = "shantanu";
+
+for(let letter of name){
+    console.log(letter);
 }
